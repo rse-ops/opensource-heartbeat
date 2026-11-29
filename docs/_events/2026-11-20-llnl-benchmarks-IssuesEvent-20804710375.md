@@ -8,6 +8,6 @@ html_url: https://github.com/llnl/benchmarks/issues/140
 repo_url: https://github.com/llnl/benchmarks
 ---
 
-<a href='https://github.com/amagela' target='_blank'>amagela</a> open issue <a href='https://github.com/llnl/benchmarks/issues/140' target='_blank'>llnl/benchmarks#140</a>.
+<a href='https://github.com/amagela' target='_blank'>amagela</a> closed issue <a href='https://github.com/llnl/benchmarks/issues/140' target='_blank'>llnl/benchmarks#140</a>.
 
 <p>LAMMPS-ACE Overhaul</p><small>...</small><a href='https://github.com/llnl/benchmarks/issues/140' target='_blank'>View Comment</a>
